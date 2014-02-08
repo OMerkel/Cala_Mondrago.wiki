@@ -1,1 +1,14 @@
 Welcome to the Cala_Mondrago wiki!
+
+Logos and trademarks belong to their respective owners.
+
+# Online usage of Mondrago
+
+_Start an online_ __Mondrago__ _session on_ http://omerkel.github.io/Cala_Mondrago/html5/src/
+
+## Known issues
+
+### Mozilla Firefox 27 on Android 4...
+... [fennec-27.0.multi.android-arm.apk](http://ftp.mozilla.org/pub/mozilla.org/mobile/releases/27.0/android-armv6/multi/) is known to cause unexpected behavior.
+
+* As soon as you select one of your pawns the available legal moves are displayed correctly. Now even if you select a place that is actually out of legal range it looks like a best guess is performed and the corresponding pawn moves. Since this is not happening on other hardware/software setups this might be an issue of jQuery Mobile (third party library in use) or the fennec browser itself. Since the impact for game play is low this will most likely not be fixed. If this is disturbing to you the recommendation is to use Google Chrome on Android for this purpose.
