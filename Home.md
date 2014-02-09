@@ -23,3 +23,5 @@ _Start an online_ __Mondrago__ _session on_ http://omerkel.github.io/Cala_Mondra
 
 ### Safari on iPad...
 ... hangs on initializing the game. Currently just a few minutes testing and no deeper investigation has been done. Funny thing to see Safari 5.1.7 on Desktop does definitively work well.
+
+* An alternative might be to use a different browser here as well.
