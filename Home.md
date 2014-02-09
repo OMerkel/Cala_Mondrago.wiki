@@ -22,4 +22,4 @@ _Start an online_ __Mondrago__ _session on_ http://omerkel.github.io/Cala_Mondra
     * use the Dalvik Byte Code *.apk version from http://sourceforge.net/projects/calamondrago/ 
 
 ### Safari on iPad...
-... hangs on initializing the game. Currently just a few minutes testing and no deeper investigation has been done. Funny thing to see Safari on Desktop does definitively work well.
+... hangs on initializing the game. Currently just a few minutes testing and no deeper investigation has been done. Funny thing to see Safari 5.1.7 on Desktop does definitively work well.
