@@ -2,6 +2,12 @@ Welcome to the Cala_Mondrago wiki!
 
 Logos and trademarks belong to their respective owners.
 
+# Installation
+
+Mind that if any sophisticated installation fails for whatever unexpected reason you can still [browse the online version](http://omerkel.github.io/Cala_Mondrago/html5/src/).
+
+After visiting the [online version](http://omerkel.github.io/Cala_Mondrago/html5/src/) your appcache shall be populated if you allow the appcache usage. Then you can simply use a bookmark and start the Mondrago game even in offline mode then.
+
 # Online usage of Mondrago
 
 _Start an online_ __Mondrago__ _session on_ http://omerkel.github.io/Cala_Mondrago/html5/src/
