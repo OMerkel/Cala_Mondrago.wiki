@@ -8,6 +8,12 @@ Mind that if any sophisticated installation fails for whatever unexpected reason
 
 After visiting the [online version](http://omerkel.github.io/Cala_Mondrago/html5/src/) your appcache shall be populated if you allow the appcache usage. Then you can simply use a bookmark and start the Mondrago game even in offline mode then.
 
+In case you like to point to a manifest file to install on FxOS as a hosted webapp please refer to
+* http://omerkel.github.io/Cala_Mondrago/html5/src/manifest_hosted.webapp
+
+To get an install package using the manifest.webapp for FxOS simply zip the content of the src folder as found at 
+* https://github.com/OMerkel/Cala_Mondrago/tree/master/html5/src
+
 # Online usage of Mondrago
 
 _Start an online_ __Mondrago__ _session on_ http://omerkel.github.io/Cala_Mondrago/html5/src/
