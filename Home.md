@@ -24,7 +24,7 @@ _Start an online_ __Mondrago__ _session on_ http://omerkel.github.io/Cala_Mondra
 ### Safari on iPad...
 ... hangs on initializing the game. Currently just a few minutes testing and no deeper investigation has been done. Funny thing to see Safari 5.1.7 on Desktop does definitively work well. To solve this I have to get in hold of such a mobile device with Javascript Debugging enabled plus working console log. After reproduction and analysis of the root cause on this issue and if I will find some spare time this could be addressed eventually.
 
-* An alternative might be to use any available different browser here as well.
+* Meanwhile an alternative might be to use any available different browser here as well.
 
 ### Older IE...
 ... prior to IE 10 are not supported. Javascript Web Worker API is used. You can find the [Web Worker specification at W3C](http://www.w3.org/TR/workers/) (World Wide Web Consortium). These are supported in [IE 10 according to MDN](http://msdn.microsoft.com/en-US/us-us/library/ie/hh673568%28v=vs.85%29.aspx) now.
