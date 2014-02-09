@@ -28,3 +28,5 @@ _Start an online_ __Mondrago__ _session on_ http://omerkel.github.io/Cala_Mondra
 
 ### Older IE...
 ... prior to IE 10 are not supported. Javascript Web Worker API is used. You can find the [Web Worker specification at W3C](http://www.w3.org/TR/workers/) (World Wide Web Consortium). These are supported in [IE 10 according to MDN](http://msdn.microsoft.com/en-US/us-us/library/ie/hh673568%28v=vs.85%29.aspx) now.
+
+* Thus if your MS operating system does not support IE >= 10 versions you might have to use a different browser (or update the system itself).
