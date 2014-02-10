@@ -28,11 +28,11 @@ _Start an online_ __Mondrago__ _session on_ http://omerkel.github.io/Cala_Mondra
     * use the Dalvik Byte Code *.apk version from http://sourceforge.net/projects/calamondrago/ 
 
 ### Mobile Safari on iPad...
-... hangs on initializing the game. This is due to Javascript HTML5 Web Worker API being used. You can find the [Web Worker specification at W3C](http://www.w3.org/TR/workers/) (World Wide Web Consortium). Mobile Safari on an iPad does not support HTML5 Web Workers yet. Funny thing to see Safari 5.1.7 on Desktop (non mobile) does definitively work well.
+... hangs on initializing the game. This is due to __Javascript HTML5 Web Worker API__ being used. You can find the [Web Worker specification at W3C](http://www.w3.org/TR/workers/) (World Wide Web Consortium). Mobile Safari on an iPad does not support HTML5 Web Workers yet. Funny thing to see Safari 5.1.7 on Desktop (non mobile) does definitively work well.
 
 * an alternative might be to use any available different browser following open web standards including HTML5 Web Workers already.
 
 ### Older IE...
-... prior to IE 10 are not supported. Javascript HTML5 Web Worker API is used. You can find the [Web Worker specification at W3C](http://www.w3.org/TR/workers/) (World Wide Web Consortium). These are supported in [IE 10 according to MDN](http://msdn.microsoft.com/en-US/us-us/library/ie/hh673568%28v=vs.85%29.aspx) now.
+... prior to IE 10 are not supported. __Javascript HTML5 Web Worker API__ is used. You can find the [Web Worker specification at W3C](http://www.w3.org/TR/workers/) (World Wide Web Consortium). These are supported in [IE 10 according to MDN](http://msdn.microsoft.com/en-US/us-us/library/ie/hh673568%28v=vs.85%29.aspx) now.
 
 * Thus if your MS operating system does not support IE >= 10 versions you might have to use a different browser (or update the system itself).
