@@ -35,7 +35,7 @@ _Start an online_ __Mondrago__ _session on_ http://omerkel.github.io/Cala_Mondra
 ### Mobile Safari on iPad/iPod...
 ... hangs on initializing the game. 
 
-* try updating to latest version of you iOS. Mondrago is __definitively working__ as expected __on iPod Touch 4th Generation Version 6.1.5 (10B400)__. This has been successfully tested.
+* try updating to latest version of your iOS. Mondrago is __definitively working__ as expected __on iPod Touch 4th Generation Version 6.1.5 (10B400)__. This has been successfully tested.
 
 * iOS Safari < 5.0: This is due to __Javascript HTML5 Web Worker API__ being used. You can find the [Web Worker specification at W3C](http://www.w3.org/TR/workers/) (World Wide Web Consortium). Mobile Safari < 5.0 on an iPad/iPod does not support HTML5 Web Workers yet (source: http://caniuse.com/#feat=webworkers ). Funny thing to see Safari 5.1.7 on Desktop (non mobile) does definitively work well.
     * an alternative might be to use any available different browser following open web standards including HTML5 Web Workers already.
