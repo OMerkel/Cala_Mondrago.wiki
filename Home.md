@@ -27,13 +27,13 @@ _Start an online_ __Mondrago__ _session on_ http://omerkel.github.io/Cala_Mondra
     * either to use Google Chrome on Android for this purpose, or
     * use the Dalvik Byte Code *.apk version from http://sourceforge.net/projects/calamondrago/ 
 
-### Mobile Safari on iPad...
+### Mobile Safari on iPad/iPod...
 ... hangs on initializing the game. 
+
+* try updating to latest version of you iOS. Mondrago is __definitively working__ as expected __on iPod Touch 4th Generation Version 6.1.5 (10B400)__. This has been successfully tested.
 
 * iOS Safari < 5.0: This is due to __Javascript HTML5 Web Worker API__ being used. You can find the [Web Worker specification at W3C](http://www.w3.org/TR/workers/) (World Wide Web Consortium). Mobile Safari < 5.0 on an iPad/iPod does not support HTML5 Web Workers yet (source: http://caniuse.com/#feat=webworkers ). Funny thing to see Safari 5.1.7 on Desktop (non mobile) does definitively work well.
     * an alternative might be to use any available different browser following open web standards including HTML5 Web Workers already.
-
-* iOS Safari >= 5.0 has not been tested so far. To test the configuration I have to get in hold of such a mobile device with Javascript Debugging enabled plus working console log. If adaptations are necessary then reproduction of behavior and analysis has to be done. Just in case of any issues: if I will find some spare time this could be addressed eventually then.
 
 ### Older IE...
 ... prior to IE 10 are not supported. __Javascript HTML5 Web Worker API__ is used. You can find the [Web Worker specification at W3C](http://www.w3.org/TR/workers/) (World Wide Web Consortium). These are supported in [IE 10 according to MSDN](http://msdn.microsoft.com/en-US/us-us/library/ie/hh673568%28v=vs.85%29.aspx) now.
