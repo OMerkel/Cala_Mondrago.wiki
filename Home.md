@@ -14,6 +14,10 @@ In case you like to point to a manifest file to install on FxOS as a hosted weba
 To get an install package using the manifest.webapp for FxOS simply zip the content of the src folder as found at 
 * https://github.com/OMerkel/Cala_Mondrago/tree/master/html5/src
 
+| <img height="480" ondragstart="return false;" alt="Mondrago on an FxOS Geeksphone Peak, own work, Oliver Merkel, Creative Commons License, This work is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License." src="http://omerkel.github.io/Cala_Mondrago/html5/res/mondrago_on_fxos.jpg" /> |
+| --- |
+| Mondrago on an FxOS Geeksphone Peak, own work, Oliver Merkel,<br /><a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/deed.en_US"><img alt="Creative Commons License" style="border-width:0" src="http://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/deed.en_US">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License</a>. |
+
 # Online usage of Mondrago
 
 _Start an online_ __Mondrago__ _session on_ http://omerkel.github.io/Cala_Mondrago/html5/src/
