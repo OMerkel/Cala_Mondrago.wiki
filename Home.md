@@ -4,10 +4,9 @@ Logos and trademarks belong to their respective owners.
 
 # Installation
 
-Mind that if any sophisticated installation fails for whatever unexpected reason you can still [browse the online version](http://omerkel.github.io/Cala_Mondrago/html5/src/).
-
-
 FirefoxOS users are able to simply and directly install from [Firefox Marketplace](https://marketplace.firefox.com/app/mondrago). <img src="http://omerkel.github.io/Cala_Mondrago/html5/res/marketplace_logo.png" width="128" />
+
+Mind that if any sophisticated installation fails for whatever unexpected reason you can still [browse the online version](http://omerkel.github.io/Cala_Mondrago/html5/src/).
 
 After visiting the [online version](http://omerkel.github.io/Cala_Mondrago/html5/src/) your appcache shall be populated if you allow the appcache usage. Then you can simply use a bookmark and start the Mondrago game even in offline mode then.
 
