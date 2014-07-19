@@ -1,4 +1,4 @@
-![Mondrago Logo](http://omerkel.github.io/Cala_Mondrago/html5/res/logo-256-shadow_dark.png) __Welcome to the Cala_Mondrago wiki!__
+<img src="http://omerkel.github.io/Cala_Mondrago/html5/res/logo-256-shadow_dark.png" alt="Mondrago Logo" width="128" /> __Welcome to the Cala_Mondrago wiki!__
 
 Logos and trademarks belong to their respective owners.
 
