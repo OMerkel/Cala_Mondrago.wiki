@@ -6,6 +6,8 @@ Logos and trademarks belong to their respective owners.
 
 FirefoxOS users are able to simply and directly install from [Firefox Marketplace](https://marketplace.firefox.com/app/mondrago). <img src="http://omerkel.github.io/Cala_Mondrago/html5/res/marketplace_logo.png" width="128" />
 
+On iOS like iPad/iPod with latest updates installed simply use regular Safari Browser and visit http://omerkel.github.io/Cala_Mondrago/html5/src/ Now select the option to save the application to the home screen. An appropriate Mondrago logo will show up as an icon on home screen. The application is stored on your device now and will run in fullscreen without any browser framing the Mondrago application. If just setting a bookmark the browser will still build a frame around the running Mondrago application. 
+
 Mind that if any sophisticated installation fails for whatever unexpected reason you can still [browse the online version](http://omerkel.github.io/Cala_Mondrago/html5/src/).
 
 After visiting the [online version](http://omerkel.github.io/Cala_Mondrago/html5/src/) your appcache shall be populated if you allow the appcache usage. Then you can simply use a bookmark and start the Mondrago game even in offline mode then.
@@ -39,7 +41,7 @@ _Start an online_ __Mondrago__ _session on_ http://omerkel.github.io/Cala_Mondra
 * Thus if your MS operating system does not support IE >= 10 versions you might have to use a different browser (or update the system itself).
 
 ### Mobile Safari on iPad/iPod...
-... hangs on initializing the game. 
+... hangs on initializing the game on older Safari/iOS versions. 
 
 * try updating to latest version of your iOS. Mondrago is __definitively working__ as expected __on iPod Touch 4th Generation Version 6.1.5 (10B400)__. This has been successfully tested.
 
