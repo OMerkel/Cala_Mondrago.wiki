@@ -6,9 +6,11 @@ Logos and trademarks belong to their respective owners.
 
 FirefoxOS users are able to simply and directly install from [Firefox Marketplace](https://marketplace.firefox.com/app/mondrago). <img src="http://omerkel.github.io/Cala_Mondrago/html5/res/marketplace_logo.png" width="128" />
 
-On iOS like iPad/iPod with latest updates installed simply use regular Safari Browser and visit http://omerkel.github.io/Cala_Mondrago/html5/src/ Now select the option to save the application to the home screen. An appropriate Mondrago logo will show up as an icon on home screen. The application is stored on your device now and will run in fullscreen without any browser framing the Mondrago application. If just setting a bookmark the browser will still build a frame around the running Mondrago application. 
+On iOS like iPad/iPod with _latest updates installed_ simply use regular _Safari_ Browser and visit http://omerkel.github.io/Cala_Mondrago/html5/src/ Now select the option to save the application to the _home screen_ in _Safari_. An appropriate Mondrago logo will show up as an icon on home screen. The application is stored and installed on your device now and will run in fullscreen without any browser framing the Mondrago application. If just setting a _bookmark_ the browser will still build a frame around the running Mondrago application. Anyway it can run offline, too, from a bookmark.
 
-Mind that if any sophisticated installation fails for whatever unexpected reason you can still [browse the online version](http://omerkel.github.io/Cala_Mondrago/html5/src/).
+If you installed it via a bookmark previously then you may have to delete the entry _omerkel.github.io_ in _Settings - Safari - Advanced - Website Data_ before.
+
+Mind that if any sophisticated installation on any device fails for whatever unexpected reason you can still [browse the online version](http://omerkel.github.io/Cala_Mondrago/html5/src/).
 
 After visiting the [online version](http://omerkel.github.io/Cala_Mondrago/html5/src/) your appcache shall be populated if you allow the appcache usage. Then you can simply use a bookmark and start the Mondrago game even in offline mode then.
 
